@@ -1,0 +1,74 @@
+$date
+	Fri Nov 21 02:44:29 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module clr_28bit_test $end
+$var wire 28 ! t_r [27:0] $end
+$var reg 28 " t_x [27:0] $end
+$var reg 4 # t_y [3:0] $end
+$scope module t $end
+$var wire 1 $ eight $end
+$var wire 1 % fifteen $end
+$var wire 1 & one $end
+$var wire 1 ' rotateone $end
+$var wire 28 ( x [27:0] $end
+$var wire 4 ) y [3:0] $end
+$var wire 1 * zero $end
+$var wire 1 + y3 $end
+$var wire 1 , y2 $end
+$var wire 1 - y1 $end
+$var wire 1 . y0 $end
+$var wire 28 / rotate2 [27:0] $end
+$var wire 28 0 rotate1 [27:0] $end
+$var wire 28 1 r [27:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1111001100110101010111110 1
+b1111001100110101010111110 0
+b11110011001101010101111100 /
+0.
+0-
+0,
+0+
+1*
+b0 )
+b111100110011010101011111 (
+1'
+0&
+0%
+0$
+b0 #
+b111100110011010101011111 "
+b1111001100110101010111110 !
+$end
+#20
+$dumpoff
+bx 1
+bx 0
+bx /
+x.
+x-
+x,
+x+
+x*
+bx )
+bx (
+x'
+x&
+x%
+x$
+bx #
+bx "
+bx !
+$end

@@ -1,0 +1,132 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/aarch64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/aarch64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/aarch64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/aarch64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/aarch64-linux-gnu/ivl/va_math.vpi";
+:vpi_module "/usr/lib/aarch64-linux-gnu/ivl/v2009.vpi";
+S_0xaae67ddf0f90 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0xaae67ddf0430 .scope module, "clr_28bit_test" "clr_28bit_test" 3 8;
+ .timescale 0 0;
+v0xaae67de9a2f0_0 .net "t_r", 27 0, L_0xaae67de9bbe0;  1 drivers
+v0xaae67de9a3b0_0 .var "t_x", 27 0;
+v0xaae67de9a450_0 .var "t_y", 3 0;
+S_0xaae67ddef8d0 .scope module, "t" "clr_28bit" 3 14, 4 8 0, S_0xaae67ddf0430;
+ .timescale 0 0;
+    .port_info 0 /OUTPUT 28 "r";
+    .port_info 1 /INPUT 28 "x";
+    .port_info 2 /INPUT 4 "y";
+L_0xaae67de9afd0 .functor AND 1, L_0xaae67de9adf0, L_0xaae67de9aec0, C4<1>, C4<1>;
+L_0xaae67de9b1d0 .functor AND 1, L_0xaae67de9afd0, L_0xaae67de9b0e0, C4<1>, C4<1>;
+L_0xaae67de9af60 .functor AND 1, L_0xaae67de9b1d0, L_0xaae67de9b2e0, C4<1>, C4<1>;
+L_0xaae67de9b6c0 .functor AND 1, L_0xaae67de9b4f0, L_0xaae67de9b590, C4<1>, C4<1>;
+L_0xaae67de9b8a0 .functor AND 1, L_0xaae67de9b6c0, L_0xaae67de9b800, C4<1>, C4<1>;
+L_0xaae67de9b9b0 .functor AND 1, L_0xaae67de9b8a0, L_0xaae67de9aa70, C4<1>, C4<1>;
+L_0xaae67de9bc80 .functor AND 1, L_0xaae67de9acf0, L_0xaae67de9bab0, C4<1>, C4<1>;
+L_0xaae67de9be20 .functor AND 1, L_0xaae67de9bc80, L_0xaae67de9bcf0, C4<1>, C4<1>;
+L_0xaae67de9c0c0 .functor AND 1, L_0xaae67de9be20, L_0xaae67de9bee0, C4<1>, C4<1>;
+L_0xaae67de9c180 .functor AND 1, L_0xaae67de9acf0, L_0xaae67de9ac50, C4<1>, C4<1>;
+L_0xaae67de9c250 .functor AND 1, L_0xaae67de9c180, L_0xaae67de9ab60, C4<1>, C4<1>;
+L_0xaae67de9c2c0 .functor AND 1, L_0xaae67de9c250, L_0xaae67de9aa70, C4<1>, C4<1>;
+L_0xaae67de9c3f0 .functor OR 1, L_0xaae67de9af60, L_0xaae67de9b9b0, C4<0>, C4<0>;
+L_0xaae67de9c500 .functor OR 1, L_0xaae67de9c3f0, L_0xaae67de9c0c0, C4<0>, C4<0>;
+L_0xaae67de9c380 .functor OR 1, L_0xaae67de9c500, L_0xaae67de9c2c0, C4<0>, C4<0>;
+v0xaae67ddf1380_0 .net *"_ivl_1", 26 0, L_0xaae67de9a4f0;  1 drivers
+v0xaae67de98370_0 .net *"_ivl_21", 0 0, L_0xaae67de9adf0;  1 drivers
+v0xaae67de98430_0 .net *"_ivl_23", 0 0, L_0xaae67de9aec0;  1 drivers
+v0xaae67de984d0_0 .net *"_ivl_25", 0 0, L_0xaae67de9afd0;  1 drivers
+v0xaae67de98590_0 .net *"_ivl_27", 0 0, L_0xaae67de9b0e0;  1 drivers
+v0xaae67de986a0_0 .net *"_ivl_29", 0 0, L_0xaae67de9b1d0;  1 drivers
+v0xaae67de98760_0 .net *"_ivl_3", 0 0, L_0xaae67de9a590;  1 drivers
+v0xaae67de98840_0 .net *"_ivl_31", 0 0, L_0xaae67de9b2e0;  1 drivers
+v0xaae67de98900_0 .net *"_ivl_35", 0 0, L_0xaae67de9b4f0;  1 drivers
+v0xaae67de989c0_0 .net *"_ivl_37", 0 0, L_0xaae67de9b590;  1 drivers
+v0xaae67de98a80_0 .net *"_ivl_39", 0 0, L_0xaae67de9b6c0;  1 drivers
+v0xaae67de98b40_0 .net *"_ivl_41", 0 0, L_0xaae67de9b800;  1 drivers
+v0xaae67de98c00_0 .net *"_ivl_43", 0 0, L_0xaae67de9b8a0;  1 drivers
+v0xaae67de98cc0_0 .net *"_ivl_47", 0 0, L_0xaae67de9bab0;  1 drivers
+v0xaae67de98d80_0 .net *"_ivl_49", 0 0, L_0xaae67de9bc80;  1 drivers
+v0xaae67de98e40_0 .net *"_ivl_51", 0 0, L_0xaae67de9bcf0;  1 drivers
+v0xaae67de98f00_0 .net *"_ivl_53", 0 0, L_0xaae67de9be20;  1 drivers
+v0xaae67de98fc0_0 .net *"_ivl_55", 0 0, L_0xaae67de9bee0;  1 drivers
+v0xaae67de99080_0 .net *"_ivl_59", 0 0, L_0xaae67de9c180;  1 drivers
+v0xaae67de99140_0 .net *"_ivl_61", 0 0, L_0xaae67de9c250;  1 drivers
+v0xaae67de99200_0 .net *"_ivl_65", 0 0, L_0xaae67de9c3f0;  1 drivers
+v0xaae67de992c0_0 .net *"_ivl_67", 0 0, L_0xaae67de9c500;  1 drivers
+v0xaae67de99380_0 .net *"_ivl_7", 25 0, L_0xaae67de9a7a0;  1 drivers
+v0xaae67de99460_0 .net *"_ivl_9", 1 0, L_0xaae67de9a870;  1 drivers
+v0xaae67de99540_0 .net "eight", 0 0, L_0xaae67de9c0c0;  1 drivers
+v0xaae67de99600_0 .net "fifteen", 0 0, L_0xaae67de9c2c0;  1 drivers
+v0xaae67de996c0_0 .net "one", 0 0, L_0xaae67de9b9b0;  1 drivers
+v0xaae67de99780_0 .net "r", 27 0, L_0xaae67de9bbe0;  alias, 1 drivers
+v0xaae67de99860_0 .net "rotate1", 27 0, L_0xaae67de9a630;  1 drivers
+v0xaae67de99940_0 .net "rotate2", 27 0, L_0xaae67de9a910;  1 drivers
+v0xaae67de99a20_0 .net "rotateone", 0 0, L_0xaae67de9c380;  1 drivers
+v0xaae67de99ae0_0 .net "x", 27 0, v0xaae67de9a3b0_0;  1 drivers
+v0xaae67de99bc0_0 .net "y", 3 0, v0xaae67de9a450_0;  1 drivers
+v0xaae67de99eb0_0 .net "y0", 0 0, L_0xaae67de9aa70;  1 drivers
+v0xaae67de99f70_0 .net "y1", 0 0, L_0xaae67de9ab60;  1 drivers
+v0xaae67de9a030_0 .net "y2", 0 0, L_0xaae67de9ac50;  1 drivers
+v0xaae67de9a0f0_0 .net "y3", 0 0, L_0xaae67de9acf0;  1 drivers
+v0xaae67de9a1b0_0 .net "zero", 0 0, L_0xaae67de9af60;  1 drivers
+L_0xaae67de9a4f0 .part v0xaae67de9a3b0_0, 0, 27;
+L_0xaae67de9a590 .part v0xaae67de9a3b0_0, 27, 1;
+L_0xaae67de9a630 .concat [ 1 27 0 0], L_0xaae67de9a590, L_0xaae67de9a4f0;
+L_0xaae67de9a7a0 .part v0xaae67de9a3b0_0, 0, 26;
+L_0xaae67de9a870 .part v0xaae67de9a3b0_0, 26, 2;
+L_0xaae67de9a910 .concat [ 2 26 0 0], L_0xaae67de9a870, L_0xaae67de9a7a0;
+L_0xaae67de9aa70 .part v0xaae67de9a450_0, 0, 1;
+L_0xaae67de9ab60 .part v0xaae67de9a450_0, 1, 1;
+L_0xaae67de9ac50 .part v0xaae67de9a450_0, 2, 1;
+L_0xaae67de9acf0 .part v0xaae67de9a450_0, 3, 1;
+L_0xaae67de9adf0 .reduce/nor L_0xaae67de9acf0;
+L_0xaae67de9aec0 .reduce/nor L_0xaae67de9ac50;
+L_0xaae67de9b0e0 .reduce/nor L_0xaae67de9ab60;
+L_0xaae67de9b2e0 .reduce/nor L_0xaae67de9aa70;
+L_0xaae67de9b4f0 .reduce/nor L_0xaae67de9acf0;
+L_0xaae67de9b590 .reduce/nor L_0xaae67de9ac50;
+L_0xaae67de9b800 .reduce/nor L_0xaae67de9ab60;
+L_0xaae67de9bab0 .reduce/nor L_0xaae67de9ac50;
+L_0xaae67de9bcf0 .reduce/nor L_0xaae67de9ab60;
+L_0xaae67de9bee0 .reduce/nor L_0xaae67de9aa70;
+L_0xaae67de9bbe0 .functor MUXZ 28, L_0xaae67de9a910, L_0xaae67de9a630, L_0xaae67de9c380, C4<>;
+    .scope S_0xaae67ddf0430;
+T_0 ;
+    %vpi_call/w 3 17 "$dumpfile", "clr_28bit_test.vcd" {0 0 0};
+    %vpi_call/w 3 18 "$dumplimit", 32'sb00000000101000000000000000000000 {0 0 0};
+    %vpi_call/w 3 19 "$dumpvars" {0 0 0};
+    %vpi_call/w 3 21 "$dumpon" {0 0 0};
+    %vpi_func 3 23 "$value$plusargs" 32, "x=%h", v0xaae67de9a3b0_0 {0 0 0};
+    %nor/r;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %vpi_call/w 3 24 "$display", "warning: need an unsigned 28-bit hexadecimal value for x" {0 0 0};
+    %vpi_call/w 3 25 "$display", "         e.g., +x=55330FF" {0 0 0};
+T_0.0 ;
+    %vpi_func 3 27 "$value$plusargs" 32, "y=%h", v0xaae67de9a450_0 {0 0 0};
+    %nor/r;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.2, 8;
+    %vpi_call/w 3 28 "$display", "warning: need an unsigned  4-bit hexadecimal value for y" {0 0 0};
+    %vpi_call/w 3 29 "$display", "         e.g., +y=0" {0 0 0};
+T_0.2 ;
+    %delay 10, 0;
+    %vpi_call/w 3 32 "$display", ">[%0d] x=%h", 32'sb00000000000000000000000000000000, v0xaae67de9a3b0_0 {0 0 0};
+    %vpi_call/w 3 33 "$display", ">[%0d] y=%h", 32'sb00000000000000000000000000000000, v0xaae67de9a450_0 {0 0 0};
+    %vpi_call/w 3 34 "$display", "<[%0d] r=%h", 32'sb00000000000000000000000000000000, v0xaae67de9a2f0_0 {0 0 0};
+    %delay 10, 0;
+    %vpi_call/w 3 36 "$dumpoff" {0 0 0};
+    %vpi_call/w 3 37 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "clr_28bit_test.v";
+    "clr_28bit.v";
